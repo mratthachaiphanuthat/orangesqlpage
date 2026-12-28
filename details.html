@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OrangeSQL product details</title>
+<meta name="description" content="What OrangeSQL includes today: writing, images, design deployment, setup and security, with requirements and what is planned.">
+<meta property="og:title" content="OrangeSQL product details">
+<meta property="og:description" content="What OrangeSQL includes today: writing, images, design deployment, setup and security, with requirements and what is planned.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2b1242">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top band">
+<a class="logo" href="/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#ff7d1f"/><circle cx="16" cy="16" r="12.6" fill="#fff0d2"/><path d="M16 14 L12.2 6.2 Q16 3.6 19.8 6.2Z" fill="#ff9d1c" transform="rotate(0 16 16)"/><path d="M16 14 L12.2 6.2 Q16 3.6 19.8 6.2Z" fill="#ff9d1c" transform="rotate(60 16 16)"/><path d="M16 14 L12.2 6.2 Q16 3.6 19.8 6.2Z" fill="#ff9d1c" transform="rotate(120 16 16)"/><path d="M16 14 L12.2 6.2 Q16 3.6 19.8 6.2Z" fill="#ff9d1c" transform="rotate(180 16 16)"/><path d="M16 14 L12.2 6.2 Q16 3.6 19.8 6.2Z" fill="#ff9d1c" transform="rotate(240 16 16)"/><path d="M16 14 L12.2 6.2 Q16 3.6 19.8 6.2Z" fill="#ff9d1c" transform="rotate(300 16 16)"/></svg>OrangeSQL</a>
+<nav aria-label="Main"><a href="/details" aria-current=page>Details</a><a href="/how-to-use">How to use</a><a href="/faq">FAQ</a></nav>
+</header>
+<main id="main">
+<section class="band head"><h1>What is inside OrangeSQL</h1><p>Everything on this page exists in the current build, except the short list at the end marked as planned.</p></section>
+<section class="band split"><div><h2>Writing</h2><p>Posts and pages share one simple editor. Give it a title and the web address fills itself in. Keep a draft private, then publish when it is ready.</p><p>Leave a blank line to start a new paragraph. Pictures go in where your cursor is.</p></div><figure><a href="/images/post-editor.webp"><img src="/images/post-editor.webp" width="1600" height="1075" alt="OrangeSQL post editor" loading=lazy></a></figure></section>
+<section class="band split flip"><div><h2>Image library</h2><p>Upload from the editor or from the library, add a description for screen readers, and reuse a picture anywhere.</p><p>JPEG, PNG, GIF and WebP up to 10 MB are accepted, and each file is checked by its contents, not only its name. Images are saved as normal files, so you can also manage them over FTP and scan them in.</p></div><figure><a href="/images/library.webp"><img src="/images/library.webp" width="1600" height="1067" alt="OrangeSQL image library listing six sample images with descriptions" loading=lazy></a></figure></section>
+<section class="band split"><div><h2>Designs from GitHub</h2><p>A design is a public GitHub repository holding templates, content or both. Paste its link, choose the branch and press Deploy.</p><p>Turn on auto deploy and the site updates when you push. Each version is kept with its message and status, and an earlier one can be made live again.</p><p>OrangeSQL never runs program code from a repository. It reads templates as templates and content as data.</p></div><figure><a href="/images/project.webp"><img src="/images/project.webp" width="1600" height="1280" alt="OrangeSQL project page listing three deployments with buttons to make earlier ones live" loading=lazy></a></figure></section>
+<section class="band purple"><h2>How it protects your site</h2><dl class="spec"><div><dt>One-time setup</dt><dd>The wizard needs a token that only the hosting account can read. Ten wrong tries lock it until a new token is issued, and it is disabled once setup is complete.</dd></div><div><dt>Private settings</dt><dd>The secret key and database login are kept outside the public web folder, in files only your account can read.</dd></div><div><dt>Strong admin passwords</dt><dd>At least 12 characters, checked against common passwords and against your own name and email.</dd></div><div><dt>Safer browsing</dt><dd>Pages cannot be framed by other sites, file types cannot be disguised, and the sign-in cookie is hidden from scripts.</dd></div><div><dt>HTTPS</dt><dd>When the site is set up on HTTPS, visitors are sent to the secure address and cookies travel only over it.</dd></div><div><dt>Signed updates</dt><dd>Auto deploy accepts only messages from GitHub that carry the correct signature.</dd></div><div><dt>Limited access</dt><dd>Only a full administrator can deploy a design. Other people can be given smaller sets of permissions.</dd></div></dl></section>
+<section class="band"><h2>What it needs</h2><dl class="spec"><div><dt>Hosting</dt><dd>A cPanel plan that offers Setup Python App, or another host that runs Python web apps</dd></div><div><dt>Python</dt><dd>3.10 or newer</dd></div><div><dt>Database</dt><dd>MySQL 8.0.11 or newer, or MariaDB 10.5 or newer. SQLite is available for a quick test.</dd></div><div><dt>Built with</dt><dd>Python and Django 5.2, a long-term support release</dd></div><div><dt>Current version</dt><dd>0.2.0, an early build</dd></div></dl></section>
+<section class="band tint"><h2>Planned, not built yet</h2><ul class="plan"><li>Bot checks with Cloudflare Turnstile</li><li>Request throttling</li><li>An Under Attack page</li><li>A new post editor</li></ul><p>Plans can change. Setup already has fields for Turnstile keys, but the checks themselves come in a later release.</p></section>
+<section class="band orange end"><h2>Not open for download yet</h2><p>OrangeSQL is an early build. If you would like to follow it or ask a question, write to its creator.</p><p><a class="btn dark" href="https://www.linkedin.com/in/bo-phan/">Contact on LinkedIn</a></p></section>
+</main>
+<footer class="band">
+<div class="foot">
+<div><a class="logo" href="/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#ff7d1f"/><circle cx="16" cy="16" r="12.6" fill="#fff0d2"/><path d="M16 14 L12.2 6.2 Q16 3.6 19.8 6.2Z" fill="#ff9d1c" transform="rotate(0 16 16)"/><path d="M16 14 L12.2 6.2 Q16 3.6 19.8 6.2Z" fill="#ff9d1c" transform="rotate(60 16 16)"/><path d="M16 14 L12.2 6.2 Q16 3.6 19.8 6.2Z" fill="#ff9d1c" transform="rotate(120 16 16)"/><path d="M16 14 L12.2 6.2 Q16 3.6 19.8 6.2Z" fill="#ff9d1c" transform="rotate(180 16 16)"/><path d="M16 14 L12.2 6.2 Q16 3.6 19.8 6.2Z" fill="#ff9d1c" transform="rotate(240 16 16)"/><path d="M16 14 L12.2 6.2 Q16 3.6 19.8 6.2Z" fill="#ff9d1c" transform="rotate(300 16 16)"/></svg>OrangeSQL</a><p>A content management system built around privacy and security. Created by Atthachai Phanuthat.</p></div>
+<nav aria-label="Product"><h2>Product</h2><a href="/">Overview</a><a href="/details">Details</a><a href="/how-to-use">How to use</a><a href="/faq">FAQ</a></nav>
+<nav aria-label="More"><h2>More</h2><a href="/privacy">Privacy policy</a><a href="https://atthachai.com">atthachai.com</a><a href="https://www.linkedin.com/in/bo-phan/">Contact on LinkedIn</a></nav>
+</div>
+<p class="fine">© 2026 Atthachai Phanuthat. This site sets no cookies and runs no analytics.</p>
+</footer>
+</body>
+</html>
