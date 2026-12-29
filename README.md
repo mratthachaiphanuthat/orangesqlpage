@@ -1,6 +1,7 @@
 # OrangeSQL product site
 
 The promotion site for OrangeSQL: overview, details, how to use, FAQ and privacy policy.
+English only, like OrangeSQL itself: do not add translated pages or a language switcher.
 Plain HTML and CSS. No build step, no JavaScript, no cookies, no analytics.
 
 ## Deploy on Vercel
